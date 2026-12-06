@@ -46,8 +46,10 @@ Plaintext
 https://raw.githubusercontent.com/anhduytan2000-netizen/caidat/main/code
 Mở PowerShell (Admin) và chạy:
 
-PowerShell
+---PowerShell
+-----------------------------------------------------------------------------------
 irm "https://raw.githubusercontent.com/anhduytan2000-netizen/caidat/main/code" | iex
+-----------------------------------------------------------------------------------
 2. Lưu ý chi tiết khi viết, sửa và chạy code
 Lưu ý về cú pháp & môi trường PowerShell
 Mã hóa file (UTF-8 with BOM): Khi lưu file .ps1 trên trình soạn thảo để đưa lên GitHub, nên lưu dạng UTF-8 (hoặc UTF-8 with BOM nếu dùng Windows PowerShell 5.1) để ký tự tiếng Việt trong chuỗi Write-Host không bị lỗi font.
